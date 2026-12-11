@@ -3,8 +3,8 @@ Contributors: stockdio
 Tags: stocks, ticker, graph, finance, chart
 License: See www.stockdio.com/wordpress for details
 Requires at least: 3.1
-Tested up to: 7.04
-Stable tag: 1.9.29
+Tested up to: 7.2
+Stable tag: 1.9.30
 Easy to use and versatile stock market ticker, with support of over 65 world exchanges, indices, commodities and currencies.
 
 == Description ==

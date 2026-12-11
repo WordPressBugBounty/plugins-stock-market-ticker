@@ -4,7 +4,7 @@
 	Plugin URI: http://www.stockdio.com
 	Description: Easy to use and versatile stock market ticker, with support of over 65 world exchanges, commodities, indices and currencies.
 	Author: Stockdio
-	Version: 1.9.29
+	Version: 1.9.30
 	Author URI: http://www.stockdio.com
 */
 //set up the admin area options page 
@@ -1018,6 +1018,9 @@ function stockdio_ticker_func( $atts ) {
 	}
 	//assign settings values to $stockdio_ticker_options
   	$stockdio_ticker_options = get_option( 'stockdio_ticker_options' );
+  	if (!is_array($stockdio_ticker_options)) {
+  	    $stockdio_ticker_options = array();
+  	}
 	
 	 $api_key = '';
 	if (isset($stockdio_ticker_options['api_key']))
